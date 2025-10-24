@@ -1,4 +1,4 @@
-## double-ratchet-chat
+## Double Ratchet Chat
 
 > [!NOTE]
 >
